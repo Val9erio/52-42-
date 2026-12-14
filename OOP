@@ -1,0 +1,16 @@
+class Vehicle:
+    def describe(self) -> str:
+        return "Транспорт"
+
+
+class Bicycle(Vehicle):
+    def describe(self) -> str:
+        return "Велосипед"
+
+Приклад використання 
+
+v = Vehicle()
+b = Bicycle()
+
+print(v.describe())  # Транспорт
+print(b.describe())  # Велосипед
